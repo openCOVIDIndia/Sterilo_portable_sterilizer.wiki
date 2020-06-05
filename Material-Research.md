@@ -22,19 +22,31 @@ UV-C effects on materials like PP, PC, ABS and PET for extensive exposure (6 to 
 | ------------- |:-------------:| -------------:| 
 | Aluminium      | Excellent |  |
 | Stainless steel      | Excellent     |    |
-| Polycarbonate | Intermediate, Need special PC-UV material     |   |
+| Polycarbonate | Medium, Need special PC-UV material     |   |
 | Polybutylene terephthalate (PBT)      | TBD    |   |
 | Polyetherimide      | Excellent     |   |
 | Teflon      | TBD    |   |
 | Ultem      | TBD     |   |
 | PVDF      | TBD     |   |
 | Copper      | TBD    |   |
-| Insulation layer on Wires      | No- Subject to chalking    |  | 
+| Insulation layer on Wires      | No- Subject to chalking    | [](https://uvsolutionsmag.com/articles/2019/uv-degradation-effects-in-materials-an-elementary-overview/) | 
 | Polypropylene     | No     |   |
 | Low density polyethylene      | No     |   |
 | Acrylic      | Low     |   |
-| Acrylic      | Low     |   |
-| Acrylic      | Low     |   |
-| Acrylic      | Low     |   |
-| Acrylic      | Low     |   |
-| Acrylic      | Low     |   |
+| Polyvinylidene fluoride (PVDF)     | Low     |   |
+| Polytetrafluoroethylene (PTFE)    | Low     |   |
+| POM (Acetal)     | No     |   |
+| ABS      | No    |   |
+| PET    | Medium    |   |
+| PP     | Medium    |   |
+| PA6/6     | No    |   |
+| HDPE    | Medium    |   |
+| PA11    | Medium    |   |
+| PA12     | Medium    |   |
+| PES     | Medium    |   |
+| PPO    | Medium    |   |
+| PBT    | Medium    |   |
+| FEP	    | Excellent    |   |
+| PEEKTM	   | Excellent   |   |
+
+
