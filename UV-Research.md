@@ -71,49 +71,38 @@ The D90 value indicates the ultraviolet dose for 90% inactivation.
 | SARS Coronavirus (Hanoi) | 134 J/m2    |  Kariwa 2004|
 | SARS Coronavirus (Urbani) | 241 J/m2    |  Darnell 2004|
 
-## Air and Surface Disinfection
-
-![https://s3-us-west-2.amazonaws.com/secure.notion-static.com/cc728412-6289-4766-b00f-46d3b508b1f3/Untitled.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/cc728412-6289-4766-b00f-46d3b508b1f3/Untitled.png)
-Source: UV germicidal Handbook. D.Kowalski
-
 ## Time
 
 Estimating UV-C Sterilization Dosage forCOVID-19 Pandemic Mitigation EffortsPaolo [Arguellespa394@cornell.edu](mailto:Arguellespa394@cornell.edu)
 
-![https://s3-us-west-2.amazonaws.com/secure.notion-static.com/c555a873-5b0a-4681-a116-7ff1d567c2b5/Untitled.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/c555a873-5b0a-4681-a116-7ff1d567c2b5/Untitled.png)
-
+![Time Formula](https://github.com/openCOVIDIndia/Sterilo_portable_sterilizer/blob/master/doc/EN/img/research/Time%20formula.jpg)
+![Time Formula 2](https://github.com/openCOVIDIndia/Sterilo_portable_sterilizer/blob/master/doc/EN/img/research/Disinfection.jpg)
 []()
-
-UV-techniek -Meyer Gmbh-Product information
-
-15
-
-![https://s3-us-west-2.amazonaws.com/secure.notion-static.com/f6e5e27c-0c0d-4dfb-b3d6-bbd930f7b31c/Untitled.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/f6e5e27c-0c0d-4dfb-b3d6-bbd930f7b31c/Untitled.png)
 
 ## RH Effects on Viruses
 
 The effect of relative humidity on virus UV susceptibility is much less pronounced than it is in bacteria. Table 4.7 summarizes all the available data on RH effects for viruses and provides a ratio for dry to wet conditions. Except for Vaccinia, the ratio between Dry (Lo RH) and Wet (HI RH) conditions is not as great as it is in bacteria. In fact, these differences may be barely beyond the testing accuracy in most cases and therefore the conclusion that virus sensitivity decreases as RH increases must be considered a tenuous one until such time as more definitive data is accumulated on a larger number of viruses. Although DNA viruses go through a conformational change from the A form to the B form as RH increases, RNA viruses may not. RNA viruses are typically in the A conformation and if the conformation change is entirely responsible for the RH effect, it could be expected that RNA viruses would not respond to RH changes. There is, however, a possible secondary effect from RH –increased bonding of water to the virus may increase the effective diameter and causes more UV scattering. Table [3.3](https://link.springer.com/chapter/10.1007/978-3-642-01999-9_3#Tab3_3_141007_1_En)shows two complete RNA virus test results but they are hardly conclusive.
 
-![https://s3-us-west-2.amazonaws.com/secure.notion-static.com/bcd4735e-3688-4441-ae64-53e25728b4d6/Untitled.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/bcd4735e-3688-4441-ae64-53e25728b4d6/Untitled.png)
+![RH effect vs Humidity](https://github.com/openCOVIDIndia/Sterilo_portable_sterilizer/blob/master/doc/EN/img/research/Humidity.jpg)
 
 Source: [https://link.springer.com/chapter/10.1007/978-3-642-01999-9_3](https://link.springer.com/chapter/10.1007/978-3-642-01999-9_3)
 
-![https://s3-us-west-2.amazonaws.com/secure.notion-static.com/e208442d-6c3c-4209-b0f6-1bd953bcf863/Untitled.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/e208442d-6c3c-4209-b0f6-1bd953bcf863/Untitled.png)
+![Air temperature effects](https://github.com/openCOVIDIndia/Sterilo_portable_sterilizer/blob/master/doc/EN/img/research/temperature.jpg)
 
-# Effect of UV-C on materials used inside hospitals:
+# Effect of UV-C on materials used inside hospitals: (This section needs to be updated)
 
 # Instruments to measure UVC doses:
 
 1. UVC radiometers: biotechnical dosimeters, electronic and spectral radiometers
 2. Chemical dosimeters
 
-**Disposable indicators** consist of substrates with photoactive ink- a mixture of a photoinitiator and pH-dependent pigment. It reacts to the UVC dose received, inducing a change in its pH and hence its color. The ink can be modified to respond (change color) at different pre-set levels of energy.  ([https://www.sciencedirect.com/science/article/pii/S0305417919300920#bib0080](https://www.sciencedirect.com/science/article/pii/S0305417919300920#bib0080))
+**Disposable indicators** consist of substrates with photoactive ink- a mixture of a photoinitiator and pH-dependent pigment. It reacts to the UVC dose received, inducing a change in its pH and hence its color. The ink can be modified to respond (change color) at different pre-set levels of energy.  
 
-Change in colour of the indicator- will correspond to the amount of radiation dosage received.
+Change in color of the indicator- will correspond to the amount of radiation dosage received.
 
 UVC disposable dosimeter: ([http://intellego-technologies.com/hospital/](http://intellego-technologies.com/hospital/))
 
-![https://s3-us-west-2.amazonaws.com/secure.notion-static.com/813d4c6e-6226-46ef-803e-b03bb0283223/Untitled.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/813d4c6e-6226-46ef-803e-b03bb0283223/Untitled.png)
+![UV measurement](https://github.com/openCOVIDIndia/Sterilo_portable_sterilizer/blob/master/doc/EN/img/research/Measurement.png)
 
 # **Efficacy Testing**
 
@@ -123,8 +112,6 @@ UVC disposable dosimeter: ([http://intellego-technologies.com/hospital/](http://
 4. Run individual tests for each claimed microorganism. 
 
 Note: C. Difficile spores are more difficult to disinfect with UV light
-
-![https://s3-us-west-2.amazonaws.com/secure.notion-static.com/c575bf9a-9f2d-4c73-8b1c-a11c386d77c2/Untitled.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/c575bf9a-9f2d-4c73-8b1c-a11c386d77c2/Untitled.png)
 
 # Other insights/ideas:
 
@@ -148,18 +135,13 @@ Ref **(**[http://microchemlab.com/test/uv-room-disinfection-devices](http://micr
 3. LEDs
 
 # Comparison between UV-C Lamp vs UV-C LED
+![UV Vs LED](https://github.com/openCOVIDIndia/Sterilo_portable_sterilizer/blob/master/doc/EN/img/research/LEDvsLamps.png)
 
-![https://s3-us-west-2.amazonaws.com/secure.notion-static.com/da3c1888-d6ec-46f0-866b-ad009cfa65e0/Screenshot_(220).png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/da3c1888-d6ec-46f0-866b-ad009cfa65e0/Screenshot_(220).png)
-
-![https://s3-us-west-2.amazonaws.com/secure.notion-static.com/14a3970a-6414-4e92-8c1c-eeef3e2d15dd/Untitled.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/14a3970a-6414-4e92-8c1c-eeef3e2d15dd/Untitled.png)
-
-![https://s3-us-west-2.amazonaws.com/secure.notion-static.com/12949122-0668-4407-9056-7cb7c69bcb43/Untitled.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/12949122-0668-4407-9056-7cb7c69bcb43/Untitled.png)
-
-Uv-techniek - Product information*
+## Uv-techniek - Product information*
+![UV Lamps](https://github.com/openCOVIDIndia/Sterilo_portable_sterilizer/blob/master/doc/EN/img/research/UVmodels.jpg)
 
 ## UV-C Lamps Efficiency
-
-![https://s3-us-west-2.amazonaws.com/secure.notion-static.com/d20cfdcc-c42e-4fb7-a48d-c8f47fd9e64d/Untitled.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/d20cfdcc-c42e-4fb7-a48d-c8f47fd9e64d/Untitled.png)
+![UV Efficiency](https://github.com/openCOVIDIndia/Sterilo_portable_sterilizer/blob/master/doc/EN/img/research/UVefficiency.jpg)
 
 How UV  lamps work
 
@@ -168,8 +150,6 @@ How UV  lamps work
 How open room UVC sterilizers avoid discoloration of plastics inside the room?
 
 - Systems are kept 2ft away from the target surface to avoid discoloration
-
-[Guide-to-Evaluating-UV-Disinfection-of-Mobile-Devices.pdf](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/7821ebdb-91a4-47c2-b787-b026692f2468/Guide-to-Evaluating-UV-Disinfection-of-Mobile-Devices.pdf)
 
 Confirm with each manufacturer that they’ve conducted accelerated materials testing
 
