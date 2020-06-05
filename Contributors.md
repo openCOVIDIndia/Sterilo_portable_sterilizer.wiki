@@ -4,7 +4,6 @@ You can find here the list of contributors to this project along with their prof
 ### [Krishna Thiruvengadam Rajagopal](https://www.linkedin.com/in/krishnathiruvengadam-rajagopal/)
 Impact Designer and Entrepreneur, India
 
-
 ### [Shreyas Prakash](https://www.linkedin.com/in/shreyasprakash/)
 Impact Designer and Educator, Netherlands
 
@@ -17,34 +16,28 @@ Automobile Engineer and Educator, India
 ### [Sowmya Lakshminarayanan](https://www.linkedin.com/in/sowmya-lak/)
 Microbiologist and Educator
 
-
 ### Sharat
 Electrical Power Engineer, Singapore
 
-### Essaki Raja
+### [Essaki Raja](https://www.linkedin.com/in/esakkiraja/)
 Embedded Engineer and Educator, India
-[LinkedIn](https://www.linkedin.com/in/esakkiraja/)
 
 ### Sharad Patel
 
-### Swathi Gunasekaran
-AI Engineer, India
-[LinkedIn](https://www.linkedin.com/in/krishnathiruvengadam-rajagopal/)
+### [Swathi Gunasekaran](https://www.linkedin.com/in/swathi-g-939066170/)
+Data Science Engineer, India
 
-### Raakesh Madhavan
+### [Raakesh Madhavan](https://www.linkedin.com/in/raakesh-madhavan-85327281/)
 Electronics Engineer, India
-[LinkedIn](https://www.linkedin.com/in/krishnathiruvengadam-rajagopal/)
 
-### Sathish Kumar Madheswaran
+### [Sathish Kumar Madheswaran](https://www.linkedin.com/in/sathishkumar-madheswaran-767706a0/)
 Product Designer, Sweden
-[LinkedIn](https://www.linkedin.com/in/krishnathiruvengadam-rajagopal/)
 
 ### Amitraj Deshmukh
 Electronics Engineer, India
 
-### Pratik Deshmukh
+### [Pratik Deshmukh](https://www.linkedin.com/in/pratik-deshmukh-b2a135185/)
 Young Innovator and Software Engineer, India
-[LinkedIn](https://www.linkedin.com/in/pratik-deshmukh-b2a135185/)
 
 ### Gulshan Ukey Mahindra
 Young Innovator, India
