@@ -58,9 +58,18 @@ For a conventional 15 W germicidal bulb, only about one-third (5 W) of the origi
 
 The D90 value indicates the ultraviolet dose for 90% inactivation.
 
-[Dosage for Susceptibility of Corona Virus ](https://www.notion.so/7548d530d9fd4c07aa504228d77f3b66)
-
-![https://s3-us-west-2.amazonaws.com/secure.notion-static.com/12c9d0a2-f6db-4a9a-a5a1-edc4a8824351/Untitled.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/12c9d0a2-f6db-4a9a-a5a1-edc4a8824351/Untitled.png)
+# Dosage for Susceptibility of Corona Virus 
+| Virus Type       | D90 Dose exposure required     | Source |
+| ------------- |:-------------:| -----:|
+| Coronavirus    | 7 J/m2   | Walker 2007|
+| Berne virus (Coronaviridae)   | 7 J/m2    |   Weiss 1986 |
+| Murine Coronavirus (MHV) | 15 J/m2     |  Hirano 1978|
+| Canine Coronavirus (CCV) | 29 J/m2   |  Saknimit 1988|
+| Murine Coronavirus (MHV) | 29 J/m2    |  Saknimit 1988|
+| SARS Coronavirus CoV-P9 | 40 J/m2    |  Duan 2003|
+| Murine Coronavirus (MHV)| 103 J/m2   |  Liu 2003|
+| SARS Coronavirus (Hanoi) | 134 J/m2    |  Kariwa 2004|
+| SARS Coronavirus (Urbani) | 241 J/m2    |  Darnell 2004|
 
 ## Air and Surface Disinfection
 
@@ -170,7 +179,7 @@ UV-C, the subclass of UV radiation with wavelengths between 200 and 280 nm, is n
 
 The wavelengths of visible light are tiny, measured in billionths of a meter. A billionth of a meter is called a nanometer, or nm. UVA has a wavelength range of 320-400 nm, while UVB has a range of 280-320. Meanwhile, UVC’s range stands at around 100-280.
 
-![https://s3-us-west-2.amazonaws.com/secure.notion-static.com/571822e2-f007-491e-8e3d-32e432335ea8/Untitled.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/571822e2-f007-491e-8e3d-32e432335ea8/Untitled.png)
+![UV_Spectrum](https://github.com/openCOVIDIndia/Sterilo_portable_sterilizer/blob/master/doc/EN/img/research/EM_Spectrum.jpg)
 
 ## UV-C exposure
 
