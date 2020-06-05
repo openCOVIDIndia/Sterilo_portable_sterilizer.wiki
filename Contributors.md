@@ -1,25 +1,22 @@
 # Contributors:
 You can find here the list of contributors to this project along with their profile.
 
-### Krishna Thiruvengadam Rajagopal
+### [Krishna Thiruvengadam Rajagopal](https://www.linkedin.com/in/krishnathiruvengadam-rajagopal/)
 Impact Designer and Entrepreneur, India
-[LinkedIn](https://www.linkedin.com/in/krishnathiruvengadam-rajagopal/)
 
-### Shreyas Prakash
+
+### [Shreyas Prakash](https://www.linkedin.com/in/shreyasprakash/)
 Impact Designer and Educator, Netherlands
-[LinkedIn](https://www.linkedin.com/in/shreyasprakash/)
 
-### Deepika Gopalakrishnan
+### [Deepika Gopalakrishnan](https://www.linkedin.com/in/deepika-g-6b2481154/)
 Impact Designer, India
-[LinkedIn](https://www.linkedin.com/in/deepika-g-6b2481154/)
 
-### Vivek Devaraj
+### [Vivek Devaraj](https://www.linkedin.com/in/vdevaraj/)
 Automobile Engineer and Educator, India
-[LinkedIn](https://www.linkedin.com/in/vdevaraj/)
 
-### Sowmya Lakshminarayanan
+### [Sowmya Lakshminarayanan](https://www.linkedin.com/in/sowmya-lak/)
 Microbiologist and Educator
-[LinkedIn](https://www.linkedin.com/in/sowmya-lak/)
+
 
 ### Sharat
 Electrical Power Engineer, Singapore
