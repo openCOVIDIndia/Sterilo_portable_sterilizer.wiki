@@ -143,9 +143,7 @@ Ref **(**[http://microchemlab.com/test/uv-room-disinfection-devices](http://micr
 ## UV-C Lamps Efficiency
 ![UV Efficiency](https://github.com/openCOVIDIndia/Sterilo_portable_sterilizer/blob/master/doc/EN/img/research/UVefficiency.jpg)
 
-How UV  lamps work
-
-![https://s3-us-west-2.amazonaws.com/secure.notion-static.com/7fdcee50-277e-4a5a-b8d2-49ee75c8e7ff/Untitled.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/7fdcee50-277e-4a5a-b8d2-49ee75c8e7ff/Untitled.png)
+How UV  lamps work (This section needs to be updated)
 
 How open room UVC sterilizers avoid discoloration of plastics inside the room?
 
